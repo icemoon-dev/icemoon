@@ -1,0 +1,44 @@
+name: Feature request
+description: Suggest something Icemoon should be able to do
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests here shape what gets built. The most useful ones describe the problem rather than the solution — knowing what you are trying to accomplish often produces a better answer than the feature originally asked for.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or workflow, not the feature. What is awkward or impossible today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would solve it?
+      description: If you have a shape in mind, describe it. If not, leave this blank.
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle it now?
+      description: Manual steps, another tool, or not at all.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Icemoon?
+      options:
+        - Flow builder
+        - Recording
+        - Devices and fleet
+        - Accounts and proxies
+        - Scheduler
+        - AI copilot / MCP
+        - Dashboard and licensing
+        - Something else
+    validations:
+      required: true

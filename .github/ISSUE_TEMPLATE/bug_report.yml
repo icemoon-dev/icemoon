@@ -1,0 +1,86 @@
+name: Bug report
+description: Something in Icemoon does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **Do not include** activation codes, account passwords, proxy credentials or screenshots showing them. If a detail matters but is sensitive, say so and we will follow up by email.
+
+        Found a security vulnerability? Do not file it here — see [SECURITY.md](https://github.com/icemoon-dev/icemoon/blob/main/SECURITY.md).
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Add a step …
+        3. Run the flow
+        4. See the error
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Installation or first launch
+        - Connecting a device
+        - Building or editing a flow
+        - Running a flow
+        - Recording
+        - Scheduler
+        - Accounts or proxies
+        - AI copilot / MCP
+        - Dashboard or licensing
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.5"
+    validations:
+      required: true
+
+  - type: input
+    id: mac-model
+    attributes:
+      label: Mac model
+      placeholder: "Mac mini M2"
+    validations:
+      required: true
+
+  - type: input
+    id: iphone
+    attributes:
+      label: iPhone model and iOS version
+      placeholder: "iPhone 13, iOS 18.5"
+
+  - type: input
+    id: version
+    attributes:
+      label: Icemoon version
+      description: Shown in the app
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Logs, screenshots, or a recording. Redact anything sensitive first.

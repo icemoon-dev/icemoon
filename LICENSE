@@ -1,0 +1,24 @@
+Documentation licence
+=====================
+
+The documentation in this repository — README.md, everything under docs/,
+SECURITY.md and CHANGELOG.md — is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit and indicate if changes
+were made.
+
+
+The Icemoon application is NOT covered by this licence
+======================================================
+
+Icemoon (distributed as AutomationStudio.app) is commercial software.
+Its source code is not published, and no licence to copy, modify,
+redistribute or reverse engineer it is granted by this repository.
+
+Use of the application is governed by the terms at https://icemoon.app/terms
+
+Copyright (c) 2026 Icemoon. All rights reserved.

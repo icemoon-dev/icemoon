@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation guide
+    url: https://icemoon.app/install
+    about: Setup, Xcode, activation and connecting your first iPhone
+  - name: Documentation
+    url: https://github.com/icemoon-dev/icemoon/tree/main/docs
+    about: Flows, devices, accounts, scheduling and the AI copilot
+  - name: FAQ and troubleshooting
+    url: https://github.com/icemoon-dev/icemoon/blob/main/docs/faq.md
+    about: The problems people hit most often
+  - name: Security vulnerability
+    url: https://github.com/icemoon-dev/icemoon/blob/main/SECURITY.md
+    about: Please report privately, not as a public issue
+  - name: Billing, licences and everything else
+    url: mailto:hello@icemoon.app
+    about: Email us directly
