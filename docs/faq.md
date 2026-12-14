@@ -4,23 +4,15 @@
 
 ### macOS says the app is "damaged and can't be opened"
 
-It is not damaged — that is the download quarantine flag. Clear it once:
-
-```
-xattr -cr /Applications/AutomationStudio.app
-```
-
-Then open the app again.
+Confirm that you downloaded the correct build from your Icemoon dashboard. If a fresh download still fails, contact support with the exact message and your macOS version.
 
 ### Do I really need Xcode, and the iOS "Simulator" component?
 
-Both, yes. Apple only allows software onto an iPhone through its own toolchain, and since Xcode 15 the iOS platform is a separate download that bundles device support files and the Simulator together. Icemoon never uses the Simulator, but without that package a build for a real iPhone fails.
+Install full Xcode and the components it requests for iOS device support. Icemoon uses your physical iPhone. You do not need every Simulator runtime. See the [installation guide](https://icemoon.app/install#step-1).
 
 ### Do I need a paid Apple Developer account?
 
-No. A free Apple ID signed into Xcode is enough. Free signing certificates expire after seven days, and the app re-signs and reinstalls the runner on its own, so it is not something you have to track.
-
-For larger fleets a paid account ($99/year) is worth it simply because its certificates last a year and that is one fewer moving part.
+A free Apple ID works. [Sign in to Xcode](https://icemoon.app/install#step-2) on your Mac before you connect the iPhone.
 
 ### The phone says "Untrusted Developer"
 
@@ -32,17 +24,17 @@ It downloads several tools and can take a while on a slow connection. Make sure 
 
 ### Does it run on Intel Macs?
 
-No. Apple Silicon only, M1 or newer.
+The [installation guide](https://icemoon.app/install) lists separate compatibility test builds for Intel and Apple silicon on macOS 13.5 or later. The optional npm launcher for MCP currently targets Apple silicon.
 
 ## Devices
 
 ### How many iPhones can I connect?
 
-Depends on the plan: Solo covers one, Farm up to five, Scale up to twenty. Devices can be swapped from the dashboard at any time.
+Solo supports one iPhone, Farm up to five, Pro up to ten and Scale up to twenty. See the [plan comparison](https://icemoon.app/#pricing).
 
 ### Which iPhone models work?
 
-Anything still taking a current iOS release. Automation drives the interface, so an older device runs a flow about as well as a new one — what matters is whether the apps you care about still install.
+Icemoon requires iOS 16 or later. Check [your iPhone model](https://icemoon.app/devices), Xcode compatibility and the minimum iOS version for each app you want to use.
 
 Mixed fleets cost you maintenance: different screen sizes break flows that use coordinates, and different iOS versions can render the same app differently. Buying in batches of one model avoids most of that.
 
@@ -74,29 +66,29 @@ Yes — an HTTP step can call your endpoint mid-flow, to send results out or pul
 
 ### Which assistants work?
 
-The app configures Claude Desktop automatically. Because MCP is an open standard, any MCP-compatible client can connect to the same server — see [icemoon-dev/icemoon-mcp](https://github.com/icemoon-dev/icemoon-mcp).
+In the Icemoon dashboard, select **Install MCP**. If your version shows **AI Copilot**, open it and choose **Install to Claude Desktop**. Restart Claude Desktop. For other MCP clients, see the [connection guide](https://github.com/icemoon-dev/icemoon-mcp).
 
 ### Which plans include it?
 
-Farm and above.
+Solo, Farm, Pro and Scale all include the AI copilot and MCP server. [Compare plans](https://icemoon.app/#pricing).
 
 ## Privacy and data
 
 ### Where does my data go?
 
-Nowhere. Icemoon runs on your Mac, devices connect over USB, and screens, accounts and flows stay on that machine.
+Icemoon runs on your Mac and connects to your iPhones over USB.
 
-If you connect the AI copilot, screen content reaches the MCP client you chose (for example Claude) while it is working on your task — that is the one path off the machine, and it is one you opt into.
+If you use the AI copilot, screen content can reach the MCP client you connect. Review the [privacy policy](https://icemoon.app/privacy) and the policies of any services you use.
 
 ## Billing
 
 ### How do I pay?
 
-USDT (TRC-20) or SOL. There is no auto-renewal — a subscription runs for the period you paid for.
+Choose monthly or yearly billing. Card subscriptions renew automatically until you cancel in the dashboard. Crypto payments in USDT (TRC-20) or SOL cover one billing period. You renew them manually.
 
 ### Is there a trial?
 
-Solo starts with a three-day free trial on one device.
+There is currently no free trial. Check the [pricing page](https://icemoon.app/#pricing) for the latest plans.
 
 ---
 

@@ -1,11 +1,11 @@
 # Getting started
 
-From download to your first working flow. Budget about fifteen minutes, most of it waiting on downloads.
+Connect one test iPhone and record a short task. Allow extra time for the first Xcode download and device setup.
 
 ## Before you begin
 
-- A Mac with Apple Silicon (M1 or newer)
-- An iPhone and a USB cable
+- A Mac running macOS 13.5 or later. Choose the [compatibility test build](https://icemoon.app/install) for Apple silicon or Intel.
+- An iPhone running iOS 16 or later and a USB data cable. [Check supported models](https://icemoon.app/devices).
 - An Apple ID — free is fine, no paid developer membership needed
 - Around 20 GB free (Xcode is large)
 
@@ -13,12 +13,9 @@ From download to your first working flow. Budget about fifteen minutes, most of 
 
 The full step-by-step, with screenshots, lives at **[icemoon.app/install](https://icemoon.app/install)**. In outline:
 
-1. Install **Xcode** from the Mac App Store and open it once so it downloads the iOS platform package. This is required even though its name only mentions the Simulator — without it nothing can be installed on a real iPhone.
+1. Choose a [compatible Xcode release](https://developer.apple.com/xcode/system-requirements) and complete the initial setup. Include the iOS platform components. Apple also offers [older Xcode releases](https://developer.apple.com/download/all/).
 2. Add your Apple ID in **Xcode → Settings → Accounts**.
-3. Download Icemoon from your dashboard, move it to Applications, and clear the download quarantine:
-   ```
-   xattr -cr /Applications/AutomationStudio.app
-   ```
+3. Download the build for your Mac from the Icemoon dashboard, move it to Applications and follow the [installation guide](https://icemoon.app/install#step-3).
 4. Open the app. On first launch it installs the rest of what it needs by itself and shows progress while it works.
 5. Paste your activation code.
 
@@ -33,19 +30,18 @@ Both are one-time, and both are deliberate physical-presence gates — there is 
 
 ## 3. First connection
 
-Back in Icemoon, the iPhone appears in the device list. The first time you connect a device, the app builds and installs its automation runner onto the phone. That build takes a few minutes; afterwards connecting is close to instant.
+In the Icemoon dashboard, select **Add New Device** and follow the prompts. Keep the phone unlocked and connected while the first setup finishes. Check that the dashboard shows the phone’s live screen.
 
-The device is now live on the dashboard with its screen mirrored.
+If the phone is missing, [check trust and Developer Mode](https://icemoon.app/install#step-6), then [repeat the connection step](https://icemoon.app/install#step-7).
 
 ## 4. Your first flow
 
-The fastest way to learn the tool is to record something rather than build it.
+1. Open Calculator on the phone and clear the display.
+2. Select the phone in Icemoon and press **Record**.
+3. Enter **2 + 3 =** on the live screen, then press **Stop** in Icemoon.
+4. Clear the display again. Start from the same Calculator screen and press **Run**.
 
-1. Open the device and press **Record**.
-2. Perform a small task on the live screen — open an app, tap through two screens, type something.
-3. Press **Stop**.
-
-Every action you performed is now a step in an editable flow. Open any step to adjust it, delete the ones you did not mean, and press **Run** to watch it replay.
+Look for **5** on the iPhone. If the result differs, check the starting screen and the recorded steps. You can also [try this check with Claude](https://icemoon.app/mcp#first-test).
 
 From there, see [Building flows](building-flows.md) for the parts recording cannot capture on its own: conditions, variables, loops and data lists.
 

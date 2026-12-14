@@ -10,9 +10,9 @@ Because the standard is open, this is not Claude-specific — any MCP-compatible
 
 ## Setup
 
-The app registers itself with Claude Desktop for you: enable the MCP server in the app, restart Claude, and the device tools are there.
+In the Icemoon dashboard, select **Install MCP**. If your version shows **AI Copilot**, open it and choose **Install to Claude Desktop**. Restart Claude Desktop. Check that your iPhone appears in Icemoon before you start a conversation.
 
-For other clients, or if you would rather wire it up yourself:
+For clients configured through npm, the optional `icemoon-mcp` launcher (v1.0.1) targets Apple silicon Macs. Use this configuration on a compatible Mac.
 
 ```json
 {
@@ -27,7 +27,17 @@ For other clients, or if you would rather wire it up yourself:
 
 `icemoon-mcp` is a small open-source launcher that finds the installed app and connects to the server inside it. Full reference, including every available tool: [**icemoon-dev/icemoon-mcp**](https://github.com/icemoon-dev/icemoon-mcp).
 
-The copilot is part of the Farm plan and above.
+Solo, Farm, Pro and Scale all include the AI copilot and MCP server.
+
+### Check one phone with Calculator
+
+Use an unlocked test iPhone with Calculator installed. The connected assistant may receive screen content. Keep sensitive information off the test screen.
+
+1. List the connected iPhones. If there is exactly one, open Calculator on it. Otherwise, stop and ask me which phone to use.
+2. On that iPhone, clear the display and calculate 2 + 3. Leave Calculator open.
+3. Read the number on the display. If you cannot read it, tell me where the check failed.
+
+The expected result is **5**. Compare the number on the iPhone with Claude’s answer. If no phone appears, [check the device setup](https://icemoon.app/install#step-6).
 
 ## What it can do
 

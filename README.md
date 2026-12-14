@@ -36,7 +36,7 @@ Icemoon takes a third route. Your iPhone stays on stock firmware and keeps takin
 └──────────────┘
 ```
 
-Nothing leaves the machine. Devices, screens, accounts and flows stay local.
+Icemoon runs on your Mac. When you use an AI assistant, information such as screen content can reach the MCP client you connect.
 
 ## What it does
 
@@ -67,12 +67,16 @@ Nothing leaves the machine. Devices, screens, accounts and flows stay local.
 
 ## Requirements
 
-- A Mac with Apple Silicon (M1 or newer)
-- An iPhone and a USB cable — stock iOS, no jailbreak
-- An Apple ID (a free one is enough)
-- Xcode from the Mac App Store
+- A Mac running macOS 13.5 or later. Choose the [compatibility test build](https://icemoon.app/install) for Apple silicon or Intel.
+- An iPhone running iOS 16 or later and a USB data cable. [Check supported models](https://icemoon.app/devices).
+- An Apple ID for signing in to Xcode. A free account works.
+- A version of Xcode compatible with your Mac and iPhone. [Check Apple’s compatibility table](https://developer.apple.com/xcode/system-requirements).
 
-Full walkthrough: **[icemoon.app/install](https://icemoon.app/install)**
+## Start with one iPhone
+
+[Connect your first iPhone](https://icemoon.app/install?utm_source=github&utm_medium=referral&utm_campaign=iphone_lab_30d&utm_content=readme_setup) and open Calculator on the phone. Clear the display, start recording in Icemoon, enter **2 + 3 =**, then stop recording. Clear the display again and replay the flow from the same screen. Check for **5** before you schedule it or add another device.
+
+To try the same task with Claude, follow the [three prompts for one iPhone](https://icemoon.app/mcp#first-test).
 
 ## Documentation
 
@@ -87,13 +91,16 @@ Full walkthrough: **[icemoon.app/install](https://icemoon.app/install)**
 
 ## Plans
 
-| | Devices | |
+| Plan | Connected iPhones | Included features |
 | --- | --- | --- |
-| **Solo** | 1 iPhone | Visual builder, scheduler, recording — starts with a free trial |
-| **Farm** | up to 5 | Adds the AI copilot, captcha solving, accounts manager, priority support |
-| **Scale** | up to 20 | Adds HTTP API access and dedicated onboarding |
+| **Solo** | 1 | Visual builder, recording, scheduler and AI copilot via MCP |
+| **Farm** | Up to 5 | Everything in Solo, plus the accounts and proxy manager, captcha solving and priority support |
+| **Pro** | Up to 10 | Everything in Farm, plus HTTP API access |
+| **Scale** | Up to 20 | Everything in Pro, plus dedicated onboarding |
 
-Current pricing: [icemoon.app/#pricing](https://icemoon.app/#pricing)
+Choose monthly or yearly billing. The pricing page shows the monthly equivalent for annual plans. Checkout shows the total for the year.
+
+There is currently no free trial. [Compare current prices](https://icemoon.app/#pricing).
 
 ## Support and feedback
 
